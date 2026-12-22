@@ -47,7 +47,7 @@ While the computer is on the Orb's network, it has no internet access through th
 
 If something doesn't work, check things in this order: power → Wi-Fi connection → file format (this tool handles that) → volume and brightness.
 
-### USB mode (alternative, no Wi-Fi)
+### USB mode, [Windows only] (alternative, no Wi-Fi)
 
 The Orb can also be loaded over USB, like a memory stick:
 
