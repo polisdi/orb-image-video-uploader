@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Packet captures and hex dumps (may contain private network data)
+*.pcap
+*.pcapng
+*.hex
+stream*.txt
+
+# Media and debug output
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.mov
+*.mkv
+test_media/
+sent_debug/
+app_extracted/
+out/
+usb_ready/
